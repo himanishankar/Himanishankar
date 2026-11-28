@@ -37,13 +37,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=himanishankar&style=flat-square&color=36BCF7" alt="Profile Visitor Count" />
 </div> 
----
 
-<!--Radial graph -->
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanishankar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
 ---
 
@@ -59,7 +53,5 @@
 </p>
 
 ---
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
+
 
