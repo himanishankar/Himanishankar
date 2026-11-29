@@ -36,18 +36,6 @@
 
 ---
 
-### Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[GoalGrow](https://github.com/himanishankar/goalgrow)** | CLI savings goal tracker with visual progress bars and automated monthly saving projections. | `Python` |
-| **[Habit Tracker](https://github.com/himanishankar/habit-tracker)** | Zero-dependency CLI tool for tracking daily routines and streak consistency with JSON storage. | `Python` |
-| **[Moodscape](https://github.com/himanishankar/moodscape)** | Interactive mood-tracking and self-reflection web application with a clean, responsive UI. | `HTML` `CSS` `JavaScript` |
-| **[QuizMaster](https://github.com/himanishankar/quizmaster)** | Web-based interactive quiz platform built for students with instant score evaluation. | `JavaScript` `HTML` `CSS` |
-| **[LeetCode Solutions](https://github.com/himanishankar/Solutions-Leetcode)** | Curated repository of optimized solutions to Data Structures & Algorithms problems. | `Python` `C++` `Java` |
-
----
-
 ### GitHub & DSA Analytics
 
 <div align="center">
