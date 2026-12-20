@@ -37,11 +37,3 @@
 </div>
 
 <br />
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=himanishankar&theme=tokyonight&hide_border=true&background=1a1b27&ring=0f766e&fire=7aa2f7&currStreakLabel=7aa2f7" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1e3a8a,100:1a1b27&height=100&section=footer" width="100%" />
-</div>
