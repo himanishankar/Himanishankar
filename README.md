@@ -1,57 +1,47 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f766e&height=180&section=header&text=Hi%20there,%20I'm%20Himani!&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Undergrad%20%7C%20Problem%20Solver%20%7C%20Developer&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:1e3a8a,100:0f766e&height=180&section=header&text=Hi%20there,%20I'm%20Himani!&fontSize=38&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Undergrad%20%7C%20Problem%20Solver%20%7C%20Developer&descAlignY=60&descSize=16&descColor=7aa2f7" width="100%" />
 </div>
 
 <p align="center">
   <a href="mailto:shankar29hima@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shankar29hima%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-shankar29hima%40gmail.com-1a1b27?style=for-the-badge&logo=gmail&logoColor=7aa2f7&labelColor=24283b" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=himanishankar&style=for-the-badge&color=0f766e" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=himanishankar&style=for-the-badge&color=0f766e&labelColor=24283b" alt="Profile Views" />
 </p>
 
----
+<br />
 
-### About Me
+### ✨ About Me
 
-- **Education:** B.E. in Computer Science & Engineering (Bangalore, India)
-- **Focus Areas:** Data Structures & Algorithms, Backend & CLI Tooling, and Full-Stack Web Development
-- **Currently Working On:** Building practical Python/C++ utilities, full-stack web apps, and solving daily algorithmic challenges
+- 🎓 **Education:** B.E. in Computer Science & Engineering *(Bengaluru, India)*
+- 🎯 **Focus Areas:** Data Structures & Algorithms, Backend & CLI Tooling, and Full-Stack Web Development
+- 🔭 **Currently Working On:** Building practical Python/C++ utilities, full-stack web apps, and solving daily algorithmic challenges
 
----
+<br />
 
-### Languages & Tools
+### 🛠️ Languages & Tools
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,html,css,git,linux,vscode&theme=dark" alt="Tech Stack" />
+  </a>
 </p>
 
+<br />
 
----
-
-### GitHub & DSA Analytics
+### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=himanishankar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Himani's GitHub Stats" />
-  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=himanishankar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=himanishankar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=0f766e" alt="Himani's GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanishankar&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=himanishankar&theme=tokyonight&hide_border=true&background=1a1b27&ring=0f766e&fire=7aa2f7&currStreakLabel=7aa2f7" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/code77himani?theme=tokyonight&font=Karma&ext=heatmap" alt="LeetCode Stats" />
-</div>
-
----
-
-### Contribution Activity
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/himanishankar/himanishankar/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1e3a8a,100:1a1b27&height=100&section=footer" width="100%" />
 </div>
