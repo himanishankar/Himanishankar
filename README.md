@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,html,css,git,linux,vscode&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,html,css,git,linux,vscode,dart&theme=dark" alt="Tech Stack" />
   </a>
 </p>
 
