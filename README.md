@@ -3,9 +3,6 @@
 </div>
 
 <p align="center">
-  <a href="mailto:shankar29hima@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shankar29hima%40gmail.com-1a1b27?style=for-the-badge&logo=gmail&logoColor=7aa2f7&labelColor=24283b" alt="Email" />
-  </a>
   <img src="https://komarev.com/ghpvc/?username=himanishankar&style=for-the-badge&color=0f766e&labelColor=24283b" alt="Profile Views" />
 </p>
 
