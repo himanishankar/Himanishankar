@@ -19,6 +19,12 @@ Side quests: **DSA**, **OS**, and locking in for **GSoC 2027**.
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
+</p>
+
+---
+
 ### Stack
 
 <p align="left">
@@ -34,21 +40,14 @@ Side quests: **DSA**, **OS**, and locking in for **GSoC 2027**.
 ### GitHub Activity
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=himanishankar&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=8b949e" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanishankar&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=himanishankar&theme=dark&hide_border=true&background=0d1117&ring=8b949e&fire=e6edf3&currStreakLabel=e6edf3" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=himanishankar&theme=github-compact&bg_color=0d1117&color=e6edf3&line=58a6ff&point=ffffff&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
 ---
-
-### Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanishankar/Himanishankar/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanishankar/Himanishankar/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/himanishankar/Himanishankar/output/github-contribution-grid-snake.svg" />
-</picture>
-
-<br/>
 
 <p align="center">
   <sub><i>First, solve the problem. Then, write the code.</i></sub>
