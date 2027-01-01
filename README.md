@@ -1,4 +1,4 @@
-<!-- Header Banner (Minimalist Dark / No Blue) -->
+<!-- Header Banner (Minimalist Dark Blue) -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=180&section=header&text=Himani%20Shankar&fontSize=48&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=CS%20Undergrad%20%C2%B7%20Python%2C%20Systems%20%26%20CLI%20Tooling%20%C2%B7%20Open%20Source%20(GSoC%202027)&descAlignY=58&descSize=16" width="100%" alt="Himani Shankar Header" />
 </div>
