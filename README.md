@@ -7,16 +7,17 @@
   <a href="mailto:shankar29hima@gmail.com">
     <img src="https://img.shields.io/badge/Email-shankar29hima@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=himanishankar&label=Views&color=30363d&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=himanishankar&label=Views&color=30363d&style=flat-square" alt="Profile Views"/>
 </p>
 
 ---
+### 🚀 About Me
 
-### About
+Hi, I'm **Himani Shankar** — a Computer Science undergrad building reliable, well-documented software in Python, C/C++, and modern web frameworks.
 
-CS undergrad who ships Python/CLI tools & lives in the terminal.  
-Side quests: **DSA**, **OS**, and locking in for **GSoC 2027**.
-
+- **Engineering Focus:** Designing CLI utilities (`linkcheck`), AI-assisted web apps (`Research-agent`, `moodscape`), and automated test suites.
+- **Problem Solving:** Daily DSA practice synced via LeetCode, plus HackerRank challenges.
+- **Goals for 2027:** Contributing to open-source communities through **GSoC 2027** and joining an engineering team as a **Software Engineering Intern**.
 ---
 
 <p align="center">
